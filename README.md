@@ -12,7 +12,7 @@
 
 <p><b><a href="https://github.com/l12x21y/RecordingDate">RecordingDate</a></b>　A calendar that never resets. Keep a record of everyday moments on the web or Android.　<a href="https://recordingdate.netlify.app/">Try it ↗</a></p>
 
-<p><b><a href="https://deadlinealarm.netlify.app/">Deadline Alarm</a></b>　A planner that shows how many hours you’ve already booked each day. Drag to schedule tasks, spot overloaded days and review where your time went.</p>
+<p><b>Deadline Alarm</b>　A planner that shows how many hours you’ve already booked each day. Drag to schedule tasks, spot overloaded days and review where your time went.　<a href="https://deadlinealarm.netlify.app/">Try it ↗</a></p>
 
 <p><b><a href="https://github.com/l12x21y/YXL-1212">YXL / 1212</a></b>　A typesetting tool that turns plain text into magazine pages with CSS and a headless browser.</p>
 
